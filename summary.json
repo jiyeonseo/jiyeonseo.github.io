@@ -1,1 +1,5 @@
-{"date":"2026-12-02","gmail_summary":"오늘 메일에서는 gaap-home에 새 보안 리뷰가 두 건 떴다. #21은 홈 편성 미리보기에 Actor가 없어 다른 테넌트의 홈 편성을 읽을 수 있다는 HIGH 지적이고, #20은 Redis 캐시의 잘못된 언어 값 하나가 해당 테넌트 홈 조회를 통째로 5xx로 만든다는 MEDIUM 지적이다. portal-e2e 실행이 또 실패했고, 링크 카드 관련 PR들은 이상 없음으로 정리됐다. Lily의 홈 정본 v0.70이 main에 머지됐고, 새 기기 로그인 시도나 Flex·Google Ads 신규 소식, 새 회의 초대는 없었다.","x_summary":"오늘 AI 소식은 AWS re:Invent 2일차가 중심이다. AWS가 오픈 웨이트 코딩 모델 Amazon Ergo와 추론 칩 Trainium3SR, 에이전트 행동을 규칙으로 묶는 Greenlight를 발표했다. Anthropic은 Claude를 고객 소유 데이터센터에서도 쓸 수 있게 하고, OpenAI는 GPT-6 Astra급 성능을 더 싸게 제공하는 GPT-6.1 Sol을 내놨다. Anthropic은 안전장치 보강을 위해 차세대 모델 사전학습을 6주 미뤘고, Cursor는 Grok Build로 브랜드가 바뀌어 12월 7일까지 @Cursor 태그를 @Build로 바꿔야 한다. 12월 1일부터는 Gemini 2.5가 신형 모델로 넘어가고 Gemini 4 Carbon과 Argon 가격이 2배가 됐다."}
+{
+  "date": "2026-12-03",
+  "x_summary": "아마존이 첫 오픈 웨이트 모델 Ergo(1.1T MoE)를 공개했고, NVIDIA는 GTC 워싱턴에서 Nemotron 등 오픈 모델을 대거 발표했다. Anthropic은 차기 사전학습을 6주 이상 미루며 속도 조절을 제안했고, OpenAI는 같은 날 인간의 통제권을 강조하는 에세이로 맞대응했다. ChatGPT Dots가 Plus 전 세계로 확대됐고, Claude는 애플워치와 AWS 온프레미스로 넓어졌다. 개발 쪽은 Astral ty 1.0, 쿠버네티스 1.38 RC, Docker 25 종료가 소식이다. 팬덤 쪽에서는 Paprika와 Respace가 생성형 AI 팝업 콘텐츠 MOU를 맺었다.",
+  "gmail_summary": "구글 보안 알림으로 12월 2일 밤 Mac OS에서 새 로그인이 있었다. gaap-home #29에 치즈가 할당됐고 보안 리뷰에서 MEDIUM 1건과 LOW 1건이 나왔다. gaap-home #21은 어제 HIGH가 해소된 뒤 새 라운드에서 MEDIUM 1건과 LOW 1건이 나왔다. Ariana가 12월 9일 점심에 초대했고, App Store Connect 한국 세금 명세서가 발급됐다."
+}
